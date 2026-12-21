@@ -54,12 +54,12 @@ class VurderingRepository(private val database: DatabaseInterface) : IVurderingR
             }
         }
 
-    override fun updatePublishedAt(vurderingUUID: UUID) =
+    override fun updatePublishedAt(vurderingUuid: UUID) =
         database.connection.use { connection ->
             connection.prepareStatement(UPDATE_PUBLISHED_AT).use {
                 it.setObject(1, nowUTC())
                 it.setObject(2, nowUTC())
-                it.setString(3, vurderingUUID.toString())
+                it.setString(3, vurderingUuid.toString())
                 val updated = it.executeUpdate()
                 if (updated != 1) {
                     throw SQLException("Expected a single row to be updated, got update count $updated")

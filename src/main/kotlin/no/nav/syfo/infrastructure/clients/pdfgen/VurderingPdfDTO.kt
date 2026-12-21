@@ -25,6 +25,6 @@ data class VurderingPdfDTO private constructor(
     )
 
     companion object {
-        private val formatter = DateTimeFormatter.ofPattern("dd. MMMM yyyy", Locale("no", "NO"))
+        private val formatter = DateTimeFormatter.ofPattern("dd. MMMM yyyy", Locale.forLanguageTag("no-NO"))
     }
 }

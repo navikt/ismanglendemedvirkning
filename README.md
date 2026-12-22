@@ -20,7 +20,7 @@ Applikasjon for å lagre vurderinger i henhold til §8-8 i folketrygdloven rundt
 
 #### Requirements
 
-* JDK 21
+* JDK 25
 
 ### Build
 
